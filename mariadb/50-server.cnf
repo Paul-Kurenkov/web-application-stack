@@ -1,0 +1,10 @@
+[mysqld]
+server-id = 222
+log_bin = /var/log/mysql/mariadb-bin
+binlog_format = ROW
+bind-address = 192.168.15.222
+
+# TLS сертификаты
+ssl_ca = /etc/mysql/ssl/ca.crt
+ssl_cert = /etc/mysql/ssl/server.crt
+ssl_key = /etc/mysql/ssl/server.key
